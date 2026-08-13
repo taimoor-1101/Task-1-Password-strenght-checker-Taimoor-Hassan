@@ -1,0 +1,5 @@
+# Core tool has zero required dependencies (stdlib only).
+# Install these for optional features / development:
+
+requests>=2.31    # required only for --check-pwned (Have I Been Pwned integration)
+pytest>=7.4       # required only to run the test suite

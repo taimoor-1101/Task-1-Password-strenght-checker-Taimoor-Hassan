@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "password-strength-checker"
+version = "1.0.0"
+description = "Entropy-based, breach-aware password strength checker with a CLI and JSON API."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Taimoor Hassan" }]
+keywords = ["security", "password", "entropy", "cli", "cybersecurity"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Topic :: Security",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pwned = ["requests>=2.31"]
+dev = ["pytest>=7.4", "requests>=2.31"]
+
+[project.scripts]
+password-checker = "password_checker.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["password_checker*"]
